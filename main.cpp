@@ -33,16 +33,36 @@ void char_frequency() {
     (void)count;
 }
 
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
 extern "C" int frost_quartz();
-extern "C" void clever_thicket();
-extern "C" void gentle_bridge();
+extern "C" void subtle_signal();
+extern "C" void frost_vale();
+extern "C" void calm_quartz();
+extern "C" void amber_lantern();
 
 int main() {
     digit_product();
     shift_right();
     geometric_sum();
     char_frequency();
-    clever_thicket();
-    gentle_bridge();
+    balanced_sum();
+    merge_text();
+    subtle_signal();
+    frost_vale();
+    calm_quartz();
+    amber_lantern();
     return frost_quartz();
 }
